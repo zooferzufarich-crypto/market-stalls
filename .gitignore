@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Backend runtime
+/backend/data/
+/backend/.env
+
+# Node / frontend
+/frontend/node_modules/
+/frontend/dist/
+/frontend/.vite/
+/frontend/.DS_Store
+
+# Editor / system
+.DS_Store
+.idea/
+.vscode/
