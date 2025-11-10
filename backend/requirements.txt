@@ -10,3 +10,4 @@ numpy>=1.26.0
 onnxruntime>=1.18.0
 redis>=5.0.1
 loguru>=0.7.2
+aiosqlite>=0.20.0

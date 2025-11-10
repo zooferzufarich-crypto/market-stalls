@@ -9,7 +9,7 @@
 uv pip install -r requirements.txt
 
 # запуск приложения
-uvicorn app.main:app --reload --factory
+uvicorn app.main:app --reload
 ```
 
 Приложение поднимается на `http://127.0.0.1:8000`. Swagger-документация доступна по адресу `/docs`.

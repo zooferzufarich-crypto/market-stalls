@@ -1,0 +1,25 @@
+appId: com.parking.anpr.desktop
+productName: Parking ANPR Console
+directories:
+  output: dist/installer
+  buildResources: build
+files:
+  - dist/web/**
+  - build/electron/**
+  - package.json
+extraMetadata:
+  main: build/electron/main.js
+asar: true
+mac:
+  target:
+    - dmg
+win:
+  target:
+    - nsis
+linux:
+  target:
+    - AppImage
+    - deb
+publish:
+  provider: generic
+  url: https://example.com/downloads/
